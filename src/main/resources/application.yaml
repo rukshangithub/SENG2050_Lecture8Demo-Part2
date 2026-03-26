@@ -1,0 +1,10 @@
+spring:
+    application:
+        name: lecture8-part2-demo
+    datasource: 
+        url: jdbc:mysql://localhost:3306/seng2050
+        username: seng2050_admin
+        password: P@ssword
+    jpa:
+        show-sql: true
+    
